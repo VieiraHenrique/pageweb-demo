@@ -1,3 +1,4 @@
-document.querySelector("a").addEventListener("click", () => {
-    alert("Tu as cliqué le bouton");
+document.querySelector("a").addEventListener("mouseenter", () => {
+    let prenom = prompt("Quel est ton nom?");
+    document.querySelector("h1").innerHTML = `Bonjour ${prenom}!`;
 });
