@@ -2,4 +2,4 @@
 
 ## Mon sous-titre
 
-lorem lorem lorem
+lorem ipsum
